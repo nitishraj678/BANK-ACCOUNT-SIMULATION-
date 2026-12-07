@@ -43,22 +43,24 @@ If `bank_data.txt` is missing, the program creates it with balance 5000 and PIN 
 Delete `bank_data.txt` to start again from the first state.
 
 
+
 ## Screenshots
 
 ### 1. Balance, Deposit and Withdraw
-![Balance](./screenshots/balance_deposit_withdraw.png.webp)
+![Balance, Deposit and Withdraw](./screenshots/balance_deposit_withdraw.png.webp.png)
 
 ### 2. Change PIN
-![Change PIN](./screenshots/change_pin.png.webp)
+![Change PIN](./screenshots/change_pin.png.webp.png)
 
 ### 3. Invalid Inputs
-![Invalid Inputs](./screenshots/invalid_inputs.png.webp)
+![Invalid Inputs](./screenshots/invalid_inputs.png.webp.png)
 
 ### 4. Login Lock
-![Login Lock](./screenshots/login_lock.png.webp)
+![Login Lock](./screenshots/login_lock.png.webp.png)
 
 ### 5. Unit Testing - 18/18 Passed
-![Tests](./screenshots/tests_18_of_18.png.webp)
+![All 18 Tests Passed](./screenshots/tests_18_of_18.png.webp.png)
+
 
 ## Project structure
 
