@@ -46,20 +46,19 @@ Delete `bank_data.txt` to start again from the first state.
 ## Screenshots
 
 ### 1. Balance, Deposit and Withdraw
-<img src="./screenshots/balance_deposit_withdraw.png.webp" alt="Balance, Deposit and Withdraw" width="700">
+![Balance](./screenshots/balance_deposit_withdraw.png.webp)
 
 ### 2. Change PIN
-<img src="./screenshots/change_pin.png.webp" alt="Change PIN" width="700">
+![Change PIN](./screenshots/change_pin.png.webp)
 
 ### 3. Invalid Inputs
-<img src="./screenshots/invalid_inputs.png.webp" alt="Invalid Inputs" width="700">
+![Invalid Inputs](./screenshots/invalid_inputs.png.webp)
 
 ### 4. Login Lock
-<img src="./screenshots/login_lock.png.webp" alt="Login Lock" width="700">
+![Login Lock](./screenshots/login_lock.png.webp)
 
 ### 5. Unit Testing - 18/18 Passed
-<img src="./screenshots/tests_18_of_18.png.webp" alt="All 18 Tests Passed" width="700">
-
+![Tests](./screenshots/tests_18_of_18.png.webp)
 
 ## Project structure
 
