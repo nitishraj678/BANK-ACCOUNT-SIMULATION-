@@ -45,22 +45,20 @@ Delete `bank_data.txt` to start again from the first state.
 
 ## Screenshots
 
-This project includes screenshots demonstrating the main features, input validations, login security, and test results of the Bank Account Simulation.
-
 ### 1. Balance, Deposit and Withdraw
-![Balance, Deposit and Withdraw](screenshots/balance_deposit_withdraw.png.webp)
+<img src="./screenshots/balance_deposit_withdraw.png.webp" alt="Balance, Deposit and Withdraw" width="700">
 
 ### 2. Change PIN
-![Change PIN](screenshots/change_pin.png.webp)
+<img src="./screenshots/change_pin.png.webp" alt="Change PIN" width="700">
 
 ### 3. Invalid Inputs
-![Invalid Inputs](screenshots/invalid_inputs.png.webp)
+<img src="./screenshots/invalid_inputs.png.webp" alt="Invalid Inputs" width="700">
 
 ### 4. Login Lock
-![Login Lock](screenshots/login_lock.png.webp)
+<img src="./screenshots/login_lock.png.webp" alt="Login Lock" width="700">
 
 ### 5. Unit Testing - 18/18 Passed
-![All 18 Tests Passed](screenshots/tests_18_of_18.png.webp)
+<img src="./screenshots/tests_18_of_18.png.webp" alt="All 18 Tests Passed" width="700">
 
 
 ## Project structure
