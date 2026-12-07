@@ -42,14 +42,26 @@ Expected last line: `Result: 18 / 18 test cases passed`
 If `bank_data.txt` is missing, the program creates it with balance 5000 and PIN 1234.
 Delete `bank_data.txt` to start again from the first state.
 
+
 ## Screenshots
 
-| | |
-|---|---|
-| ![Balance, deposit, withdraw](screenshots/01_balance_deposit_withdraw.png) | ![Invalid inputs](screenshots/02_invalid_inputs.png) |
-| ![Change PIN](screenshots/03_change_pin.png) | ![Login lock](screenshots/04_login_lock.png) |
+This project includes screenshots demonstrating the main features, input validations, login security, and test results of the Bank Account Simulation.
 
-![Tests: 18 of 18 passed](screenshots/05_tests_18_of_18.png)
+### 1. Balance, Deposit and Withdraw
+![Balance, Deposit and Withdraw](screenshots/balance_deposit_withdraw.png.webp)
+
+### 2. Change PIN
+![Change PIN](screenshots/change_pin.png.webp)
+
+### 3. Invalid Inputs
+![Invalid Inputs](screenshots/invalid_inputs.png.webp)
+
+### 4. Login Lock
+![Login Lock](screenshots/login_lock.png.webp)
+
+### 5. Unit Testing - 18/18 Passed
+![All 18 Tests Passed](screenshots/tests_18_of_18.png.webp)
+
 
 ## Project structure
 
